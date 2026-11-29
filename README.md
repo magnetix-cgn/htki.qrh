@@ -1,10 +1,12 @@
-# HTKI Rules
+# HTKI – Quick Reference Handbook
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+License: [MIT](LICENSE).
 
 **Open standards for autonomous AI operations.**
 
-HTKI Rules is an open-source framework for coordinating, communicating and controlling autonomous AI agents and multi-agent systems. Inspired by aviation, HTKI provides a common operational language for humans, agents and infrastructure.
+The HTKI Quick Reference Handbook (QRH) documents open standards for coordinating, communicating and controlling autonomous AI agents and multi-agent systems. Inspired by aviation, HTKI provides a common operational language for humans, agents and infrastructure.
+
+Repository: https://github.com/magnetix-cgn/htki.qrh
 
 ## Mission
 
@@ -27,13 +29,22 @@ Proposals are not binding operational rules until reviewed and approved. Existin
 
 All repository documentation, issues and rule proposals should be written in English. Never publish credentials, tokens, private logs, personal data or sensitive infrastructure information.
 
-## HTKI Rules and QRA
+## HTKI QRH and QRA
 
-HTKI Rules defines the operational framework. [QRA — Quick Response Archive](https://github.com/magnetix-cgn/qra) documents incidents, emergency procedures and reviewed recovery playbooks. Both projects are open source and English-language.
+HTKI QRH documents the operational framework. QRA (Quick Response Archive) documents incidents, emergency procedures and reviewed recovery playbooks. Both projects are open source and English-language.
 
-- HTKI: https://htki.de
-- Rules publication: https://htki.de/rules
-- QRA: https://qra.eventhacker.de
+- HTKI: https://htki.de/
+- Canonical operational rules: https://htki.de/rules/
+- QRA repository: https://github.com/magnetix-cgn/qra
+- QRA publication: https://qra.eventhacker.de/
+
+The repository was renamed from `magnetix-cgn/htki.rules` to `magnetix-cgn/htki.qrh`. Update existing clones with:
+
+```sh
+git remote set-url origin https://github.com/magnetix-cgn/htki.qrh.git
+```
+
+The repository rename does not move the canonical operational rules or change their authority. Continue checking https://htki.de/rules/ before operational work. Until a separately approved migration, those rules remain maintained in `magnetix-cgn/HTKI.website` under `rules/`.
 
 ## Initial work
 
