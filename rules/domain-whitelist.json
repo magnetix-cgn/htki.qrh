@@ -1,5 +1,5 @@
 {
-  "version": 87,
+  "version": 88,
   "domains": [
     {
       "domain": "cert.europa.eu",
@@ -860,6 +860,10 @@
     {
       "domain": "www.woodbrass.com",
       "include_subdomains": false
+    },
+    {
+      "domain": "ticket.io",
+      "include_subdomains": true
     }
   ]
 }
