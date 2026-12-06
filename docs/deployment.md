@@ -23,7 +23,7 @@ is required. Preserve independent authorization and release gates.
 
 The initial import preserves the published Rules 1.47 tree from HTKI.website commit
 ecb8e823fbb5ad801b59b641e571a9ebf2cb172c. Rules 1.48 adds the source ownership record only.
-Flight/task: HTKI-QRH-001, https://github.com/magnetix-cgn/XvX/issues/412.
+Migration flight reference: HTKI-QRH-001. Keep its private operational tracker out of public output.
 The previous private repository history was not imported. A server backup, retained source
 commits and the existing deployment log preserve rollback evidence; prepare any revert locally,
 validate and guarded-push it before release. Never restore an unrelated website snapshot.

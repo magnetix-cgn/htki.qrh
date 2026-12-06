@@ -47,7 +47,7 @@ git remote set-url origin https://github.com/magnetix-cgn/htki.qrh.git
 ## Operational Rules
 
 This is the dedicated source repository for the Rules published at https://htki.de/rules/.
-The migration is tracked as **HTKI-QRH-001** at https://github.com/magnetix-cgn/XvX/issues/412.
+The migration flight reference is **HTKI-QRH-001**. Its original operational tracker remains private.
 The surrounding website remains in https://github.com/magnetix-cgn/HTKI.website.
 Only the published Rules are effective; open proposals are not adopted automatically.
 The existing bilingual Rules and revision history are preserved.
