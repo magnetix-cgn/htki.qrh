@@ -1,0 +1,865 @@
+{
+  "version": 87,
+  "domains": [
+    {
+      "domain": "cert.europa.eu",
+      "include_subdomains": false
+    },
+    {
+      "domain": "cert.uni-stuttgart.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "cybercheck.picologic.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "php.net",
+      "include_subdomains": true
+    },
+    {
+      "domain": "cve.org",
+      "include_subdomains": true
+    },
+    {
+      "domain": "debian.org",
+      "include_subdomains": true
+    },
+    {
+      "domain": "eur-lex.europa.eu",
+      "include_subdomains": false
+    },
+    {
+      "domain": "picologic.de",
+      "include_subdomains": true
+    },
+    {
+      "domain": "htki.de",
+      "include_subdomains": true
+    },
+    {
+      "domain": "go-contract.com",
+      "include_subdomains": true
+    },
+    {
+      "domain": "go-contract.de",
+      "include_subdomains": true
+    },
+    {
+      "domain": "taglove.de",
+      "include_subdomains": true
+    },
+    {
+      "domain": "energiai.de",
+      "include_subdomains": true
+    },
+    {
+      "domain": "eck.ventures",
+      "include_subdomains": true
+    },
+    {
+      "domain": "refundrebel.com",
+      "include_subdomains": true
+    },
+    {
+      "domain": "lumaserv.com",
+      "include_subdomains": true
+    },
+    {
+      "domain": "eventhacker.de",
+      "include_subdomains": true
+    },
+    {
+      "domain": "github.com",
+      "include_subdomains": true
+    },
+    {
+      "domain": "airport-nuernberg.de",
+      "include_subdomains": true
+    },
+    {
+      "domain": "polizei.bayern.de",
+      "include_subdomains": true
+    },
+    {
+      "domain": "bundeswehr.de",
+      "include_subdomains": true
+    },
+    {
+      "domain": "dfs.de",
+      "include_subdomains": true
+    },
+    {
+      "domain": "flightradar24.com",
+      "include_subdomains": true
+    },
+    {
+      "domain": "psynight.köln",
+      "include_subdomains": false
+    },
+    {
+      "domain": "psynight.xn--kln-sna",
+      "include_subdomains": false
+    },
+    {
+      "domain": "psynight.cologne",
+      "include_subdomains": false
+    },
+    {
+      "domain": "wiki.dolibarr.org",
+      "include_subdomains": false
+    },
+    {
+      "domain": "cloud.eventhacker.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "blickreiz.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "tickethype.net",
+      "include_subdomains": false
+    },
+    {
+      "domain": "baua.de",
+      "include_subdomains": true
+    },
+    {
+      "domain": "recht.nrw.de",
+      "include_subdomains": true
+    },
+    {
+      "domain": "bgn.de",
+      "include_subdomains": true
+    },
+    {
+      "domain": "dguv.de",
+      "include_subdomains": true
+    },
+    {
+      "domain": "gesetze-im-internet.de",
+      "include_subdomains": true
+    },
+    {
+      "domain": "logic-events.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "psynight.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.psynight.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "api.hetzner.cloud",
+      "include_subdomains": false
+    },
+    {
+      "domain": "deag.de",
+      "include_subdomains": true
+    },
+    {
+      "domain": "sec.gov",
+      "include_subdomains": true
+    },
+    {
+      "domain": "eqs-news.com",
+      "include_subdomains": true
+    },
+    {
+      "domain": "buergerinfo.koblenz.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.rhein-zeitung.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.ksta.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.fazemag.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "klubkomm.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.klubkomm.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "presseportal.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.tagesschau.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "apnews.com",
+      "include_subdomains": false
+    },
+    {
+      "domain": "thersac.icts.thers.ac.jp",
+      "include_subdomains": false
+    },
+    {
+      "domain": "commons.wikimedia.org",
+      "include_subdomains": false
+    },
+    {
+      "domain": "upload.wikimedia.org",
+      "include_subdomains": false
+    },
+    {
+      "domain": "creativecommons.org",
+      "include_subdomains": false
+    },
+    {
+      "domain": "huggingface.co",
+      "include_subdomains": false
+    },
+    {
+      "domain": "us.aws.cdn.hf.co",
+      "include_subdomains": false
+    },
+    {
+      "domain": "acme-v02.api.letsencrypt.org",
+      "include_subdomains": false
+    },
+    {
+      "domain": "youtu.be",
+      "include_subdomains": false
+    },
+    {
+      "domain": "youtube.com",
+      "include_subdomains": true
+    },
+    {
+      "domain": "googlevideo.com",
+      "include_subdomains": true
+    },
+    {
+      "domain": "ytimg.com",
+      "include_subdomains": true
+    },
+    {
+      "domain": "rfc.eventecker.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.wolfmix.com",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.daslight.com",
+      "include_subdomains": false
+    },
+    {
+      "domain": "dropbox.com",
+      "include_subdomains": true
+    },
+    {
+      "domain": "dropboxusercontent.com",
+      "include_subdomains": true
+    },
+    {
+      "domain": "facebook.com",
+      "include_subdomains": true
+    },
+    {
+      "domain": "instagram.com",
+      "include_subdomains": true
+    },
+    {
+      "domain": "arcor.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "bundeshaushalt.de",
+      "include_subdomains": true
+    },
+    {
+      "domain": "bundesfinanzministerium.de",
+      "include_subdomains": true
+    },
+    {
+      "domain": "destatis.de",
+      "include_subdomains": true
+    },
+    {
+      "domain": "wir-gegen-papier.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "pass.picologic.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "zentrale.events",
+      "include_subdomains": false
+    },
+    {
+      "domain": "platform.deepseek.com",
+      "include_subdomains": false
+    },
+    {
+      "domain": "api.deepseek.com",
+      "include_subdomains": false
+    },
+    {
+      "domain": "openstreetmap.org",
+      "include_subdomains": true
+    },
+    {
+      "domain": "ghcr.io",
+      "include_subdomains": true
+    },
+    {
+      "domain": "goauthentik.io",
+      "include_subdomains": true
+    },
+    {
+      "domain": "verliebtinkoeln.com",
+      "include_subdomains": false
+    },
+    {
+      "domain": "arts-culture-germany.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "yahoo.com",
+      "include_subdomains": false
+    },
+    {
+      "domain": "gmail.com",
+      "include_subdomains": false
+    },
+    {
+      "domain": "bootshaus-club.ticket.io",
+      "include_subdomains": false
+    },
+    {
+      "domain": "accounts.placetel.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "web.placetel.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "api.placetel.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "api.openai.com",
+      "include_subdomains": false
+    },
+    {
+      "domain": "cdn.ticket.io",
+      "include_subdomains": false
+    },
+    {
+      "domain": "bootshaus.tv",
+      "include_subdomains": true
+    },
+    {
+      "domain": "developers.openai.com",
+      "include_subdomains": false
+    },
+    {
+      "domain": "platform.openai.com",
+      "include_subdomains": false
+    },
+    {
+      "domain": "svn.code.sf.net",
+      "include_subdomains": false
+    },
+    {
+      "domain": "hafen-weihnachtsmarkt.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.weihnachtsmarkt-stadtgarten.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.koelnerweihnachtsmarkt.com",
+      "include_subdomains": false
+    },
+    {
+      "domain": "weihnachtsmarkt-an-st-aposteln.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "veedelsadvent.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.koeln-deutz.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.worringenpur.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.markt-der-engel.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "nikolausdorf.com",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.heavenue.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.santas-weihnachtsmarkt.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.bumannundsohn.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "ehrenfelder-weihnachtsmarkt.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "suelzer-weihnachtsdorf.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.suelzer-weihnachtsdorf.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "mailjet.com",
+      "include_subdomains": true
+    },
+    {
+      "domain": "icloud.com",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.kvb.koeln",
+      "include_subdomains": false
+    },
+    {
+      "domain": "auskunft.kvb.koeln",
+      "include_subdomains": false
+    },
+    {
+      "domain": "stroeer.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "laboro.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.garagenclub.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "static.wixstatic.com",
+      "include_subdomains": false
+    },
+    {
+      "domain": "scontent-dus1-1.cdninstagram.com",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.heinzels-wintermaerchen.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "heinzels-wintermaerchen.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "freelancermap.de",
+      "include_subdomains": true
+    },
+    {
+      "domain": "www.strato.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "webmail.strato.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "imap.strato.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "bollwerk-club.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "web.whatsapp.com",
+      "include_subdomains": false
+    },
+    {
+      "domain": "media.ccc.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "mastodon.social",
+      "include_subdomains": false
+    },
+    {
+      "domain": "geraffel.social",
+      "include_subdomains": false
+    },
+    {
+      "domain": "cdn.media.ccc.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "mirror.netcologne.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "ffmuc.media.ccc.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.presseportal.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.bitkom.org",
+      "include_subdomains": false
+    },
+    {
+      "domain": "arbeitsagentur.de",
+      "include_subdomains": true
+    },
+    {
+      "domain": "id.bund.de",
+      "include_subdomains": true
+    },
+    {
+      "domain": "elster.de",
+      "include_subdomains": true
+    },
+    {
+      "domain": "telekom.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "linktr.ee",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.nextlevel-entertainment.eu",
+      "include_subdomains": false
+    },
+    {
+      "domain": "ra.co",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.mixcloud.com",
+      "include_subdomains": false
+    },
+    {
+      "domain": "pypi.org",
+      "include_subdomains": false
+    },
+    {
+      "domain": "files.pythonhosted.org",
+      "include_subdomains": false
+    },
+    {
+      "domain": "sicherheitsingenieur.nrw",
+      "include_subdomains": false
+    },
+    {
+      "domain": "992b9edd.sibforms.com",
+      "include_subdomains": false
+    },
+    {
+      "domain": "creativecommons.tankerkoenig.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "chatgpt.com",
+      "include_subdomains": false
+    },
+    {
+      "domain": "kirche-sk.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.qultor.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "uni-koeln.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.erzbistum-koeln.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "gemeinden.erzbistum-koeln.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.koelner-dommusik.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.katholisch-in-koeln.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.kirchenmusik-koeln.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.kockiundschang.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.evangelisch-ehrenfeld.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.kja-koeln.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "maennerchor-eintracht-koeln-porz.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.st-severin-koeln.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "evangelisch-in-koeln-dellbrueck-holweide.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.stadt-koeln.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.porzer-rheinkirchen.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.rheinbogen-kirche.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.koelner-philharmonie.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.google.com",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.kirche-sk.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "rheinenergie.com",
+      "include_subdomains": false
+    },
+    {
+      "domain": "adamhall.s3.amazonaws.com",
+      "include_subdomains": false
+    },
+    {
+      "domain": "adjmedia.s3-website-eu-west-1.amazonaws.com",
+      "include_subdomains": false
+    },
+    {
+      "domain": "adn.harmanpro.com",
+      "include_subdomains": false
+    },
+    {
+      "domain": "amproweb.com",
+      "include_subdomains": false
+    },
+    {
+      "domain": "assets.highlite.com",
+      "include_subdomains": false
+    },
+    {
+      "domain": "briteq-lighting.com",
+      "include_subdomains": false
+    },
+    {
+      "domain": "cdb.s3-us-west-1.amazonaws.com",
+      "include_subdomains": false
+    },
+    {
+      "domain": "cdb.s3.amazonaws.com",
+      "include_subdomains": false
+    },
+    {
+      "domain": "cdn.shopify.com",
+      "include_subdomains": false
+    },
+    {
+      "domain": "d295jznhem2tn9.cloudfront.net",
+      "include_subdomains": false
+    },
+    {
+      "domain": "e-assist.tech",
+      "include_subdomains": false
+    },
+    {
+      "domain": "en.starway.eu",
+      "include_subdomains": false
+    },
+    {
+      "domain": "fast-images.static-thomann.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "glp.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "images.static-thomann.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "images.thomann.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "mdgfog.s3.ca-central-1.amazonaws.com",
+      "include_subdomains": false
+    },
+    {
+      "domain": "media.steinigke.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "sgmlight.com",
+      "include_subdomains": false
+    },
+    {
+      "domain": "smoke-factory.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "static.boomtonedj.com",
+      "include_subdomains": false
+    },
+    {
+      "domain": "venuelightingeffects.com",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.adamhall.com",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.adbstagelight.com",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.aesono.fr",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.astera-led.com",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.bax-shop.nl",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.cameolight.com",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.claypaky.it",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.coemar.com",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.etcconnect.com",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.highlite.com",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.jb-lighting.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.kirstein.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.laserworld.com",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.magicfx.eu",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.manualslib.com",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.martin.com",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.musiclights.it",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.prolight.co.uk",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.robe.cz",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.sabretechnology.co.uk",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.steinigke.at",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.steinigke.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.woodbrass.com",
+      "include_subdomains": false
+    }
+  ]
+}

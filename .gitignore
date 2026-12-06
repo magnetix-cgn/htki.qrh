@@ -1,0 +1,6 @@
+presentations/
+reports/
+
+# Python generator/test runtime artifacts.
+__pycache__/
+*.py[cod]

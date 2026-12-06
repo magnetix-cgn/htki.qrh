@@ -1,0 +1,212 @@
+{
+  "schema_version": "1.0",
+  "version": 1,
+  "updated_at": "2026-12-04T03:06:25Z",
+  "canonical_url": "https://htki.de/rules/hosts.json",
+  "scope": "Principal XvX and HTKI hosts; IPv4 snapshot, not an exhaustive network inventory.",
+  "notes": [
+    "null means unknown or unverified, not proof that no address exists.",
+    "Internal IPv4 values include LAN and VPN addresses; network labels distinguish overlapping address spaces.",
+    "External IPv4 values come from host interfaces unless verification explicitly says DNS only.",
+    "No credentials, private media links, access grants or automatic DNS/hosts-file changes are included."
+  ],
+  "hosts": [
+    {
+      "id": "ai",
+      "name": "AI",
+      "hostname": "ai",
+      "aliases": [
+        "ai"
+      ],
+      "role": "HTKI and Eventhacker application server",
+      "internal_ipv4": [
+        {
+          "address": "10.8.0.1",
+          "network": "AI tunnel; peer 10.8.0.2"
+        }
+      ],
+      "external_ipv4": [
+        "94.130.7.235"
+      ],
+      "verification": {
+        "checked_at": "2026-12-04T03:06:25Z",
+        "method": "authenticated_host_interfaces"
+      },
+      "notes": [
+        "Container bridge addresses are omitted."
+      ]
+    },
+    {
+      "id": "gate",
+      "name": "Gate",
+      "hostname": "gate",
+      "aliases": [
+        "gate"
+      ],
+      "role": "Infrastructure gateway",
+      "internal_ipv4": [
+        {
+          "address": "10.10.5.2",
+          "network": "PL-Box 2 guest network"
+        },
+        {
+          "address": "10.8.0.1",
+          "network": "Gate VPN network"
+        }
+      ],
+      "external_ipv4": [
+        "94.130.7.225"
+      ],
+      "verification": {
+        "checked_at": "2026-12-04T03:06:25Z",
+        "method": "authenticated_host_interfaces"
+      },
+      "notes": [
+        "The VPN address also occurs on AI; identify it together with its network context."
+      ]
+    },
+    {
+      "id": "plbox2",
+      "name": "PL-Box 2",
+      "hostname": "plbox2",
+      "aliases": [
+        "plbox2"
+      ],
+      "role": "Xen hypervisor",
+      "internal_ipv4": [
+        {
+          "address": "10.10.5.1",
+          "network": "PL-Box 2 guest network"
+        }
+      ],
+      "external_ipv4": [
+        "94.130.70.85"
+      ],
+      "verification": {
+        "checked_at": "2026-12-04T03:06:25Z",
+        "method": "authenticated_host_interfaces"
+      },
+      "notes": []
+    },
+    {
+      "id": "chrome-magic",
+      "name": "Chrome Magic",
+      "hostname": "flight-test-server",
+      "aliases": [
+        "CM",
+        "Charlie Mike",
+        "CMOS Surf",
+        "CrewMagic",
+        "Chromium Magic",
+        "Testflight",
+        "flightserv"
+      ],
+      "role": "Browser and desktop guest on PL-Box 2",
+      "internal_ipv4": [
+        {
+          "address": "10.10.5.10",
+          "network": "PL-Box 2 guest network"
+        }
+      ],
+      "external_ipv4": null,
+      "verification": {
+        "checked_at": "2026-12-04T03:06:25Z",
+        "method": "authenticated_host_interfaces_via_existing_hypervisor_route"
+      },
+      "notes": [
+        "No public IPv4 is assigned to the observed guest interfaces. External NAT or forwarding is not inventoried. Naming does not establish browser-service readiness."
+      ]
+    },
+    {
+      "id": "chaosframe",
+      "name": "ChaosFrame",
+      "hostname": "chaosframe",
+      "aliases": [
+        "chaosframe",
+        "chaos-frame"
+      ],
+      "role": "Local XvX development workstation",
+      "internal_ipv4": [
+        {
+          "address": "192.168.170.27",
+          "network": "Local LAN; DHCP"
+        },
+        {
+          "address": "10.8.0.6",
+          "network": "Workstation VPN; peer 10.8.0.5"
+        }
+      ],
+      "external_ipv4": null,
+      "verification": {
+        "checked_at": "2026-12-04T03:06:25Z",
+        "method": "local_host_interfaces"
+      },
+      "notes": [
+        "No public IPv4 is assigned to the observed workstation interfaces. External NAT address is unverified. Container bridge addresses are omitted."
+      ]
+    },
+    {
+      "id": "bwbox",
+      "name": "BWBOX",
+      "hostname": "BWBOX",
+      "aliases": [
+        "bwbox"
+      ],
+      "role": "Bollwerk local host",
+      "internal_ipv4": [
+        {
+          "address": "192.168.178.232",
+          "network": "Bollwerk LAN"
+        }
+      ],
+      "external_ipv4": null,
+      "verification": {
+        "checked_at": "2026-12-04T03:06:25Z",
+        "method": "authenticated_host_interfaces"
+      },
+      "notes": [
+        "No public IPv4 is assigned to the observed host interfaces. External NAT address is unverified."
+      ]
+    },
+    {
+      "id": "pws1",
+      "name": "PWS1",
+      "hostname": null,
+      "aliases": [
+        "pws1"
+      ],
+      "role": "Web server; current role not inspected",
+      "internal_ipv4": null,
+      "external_ipv4": [
+        "94.130.7.227"
+      ],
+      "verification": {
+        "checked_at": "2026-12-04T03:06:25Z",
+        "method": "dns_only"
+      },
+      "notes": [
+        "pws1.picologic.de resolves to the listed external address. SSH timed out; hostname, interface ownership and internal addresses are not verified."
+      ]
+    },
+    {
+      "id": "plbox1",
+      "name": "PL-Box 1",
+      "hostname": null,
+      "aliases": [
+        "plbox1"
+      ],
+      "role": "Historical server alias; current identity unverified",
+      "internal_ipv4": null,
+      "external_ipv4": [
+        "94.130.7.235"
+      ],
+      "verification": {
+        "checked_at": "2026-12-04T03:06:25Z",
+        "method": "dns_only_host_identity_unverified"
+      },
+      "notes": [
+        "plbox1.picologic.de resolves to the same external address as AI. SSH rejected a changed host key; host identity and internal addresses are unverified. Do not treat this DNS record as proof of a separate host or bypass host-key checking."
+      ]
+    }
+  ]
+}

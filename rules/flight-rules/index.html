@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HTKI Flight Rules – Eventhacker / XvX</title>
+<link rel="canonical" href="https://htki.de/rules/flight-rules/">
+<style>
+:root{color-scheme:light dark;--bg:#f5f7f9;--panel:#fff;--ink:#151a20;--muted:#5d6875;--line:#d8e1e8;--accent:#005f73}
+@media(prefers-color-scheme:dark){:root{--bg:#071018;--panel:#101a24;--ink:#f4f7fb;--muted:#b8c3cf;--line:#2b3a48;--accent:#41c7b9}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Arial,Helvetica,sans-serif}
+header,main,footer{width:min(1000px,calc(100% - 36px));margin:auto}header{padding:44px 0 24px}
+h1{font-size:clamp(32px,5.7vw,54px);line-height:1.1;margin:12px 0}h2{margin-top:42px;font-size:28px}h3{font-size:21px}
+a,.eyebrow{color:var(--accent)}.meta,footer{color:var(--muted)}nav{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0}
+nav a,.badge{border:1px solid var(--line);border-radius:6px;padding:5px 10px}
+.card{padding:20px;margin:18px 0;background:var(--panel);border:1px solid var(--line);border-radius:9px}
+table{width:100%;border-collapse:collapse;margin:18px 0}th,td{padding:12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--panel)}code{font:0.9em/1.5 ui-monospace,Consolas,monospace;overflow-wrap:anywhere}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;padding:16px;background:var(--panel);border:1px solid var(--line);border-radius:7px}
+ol li,ul li{margin:8px 0}.scroll{overflow-x:auto}.muted{color:var(--muted)}
+footer{padding:22px 0;border-top:1px solid var(--line);font-size:14px;margin-top:40px}
+@media(max-width:640px){body{font-size:16px}th,td{padding:8px;font-size:14px}}@media print{body{background:#fff;color:#000}.card,pre{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header>
+<div class="eyebrow">HTKI · Eventhacker · XvX Core</div>
+<h1>Flight Rules</h1>
+<p>Flugfunk-inspirierte Regeln für KI-Aufträge, Worker und die Eventhacker Flight Map.</p>
+<p class="meta">Version 1.1 · 29 November 2026 · Deutsch / English</p>
+<nav aria-label="Navigation"><a href="../">← HTKI AI Rules</a><a href="#de">Deutsch</a><a href="#en">English</a><a href="https://map.eventhacker.de/">Flight Map</a></nav>
+<div class="card"><strong>Geltungsbereich / Scope:</strong> Diese Flight Rules ergänzen die <a href="../">HTKI AI Rules</a>, ersetzen sie aber nicht. Vorrang haben stets Berechtigungen, Domain-Whitelist, Sicherheitsregeln und die ausdrücklich freigegebene Aufgabenrevision. Die Begriffe sind eine interne KI-/Task-Konvention, keine echten Anweisungen für die Luftfahrt. / These are internal task-management conventions, not real aviation instructions.</div>
+</header>
+<main>
+<section lang="en" id="incident-flight-reports"><h2>Automatic HTKI Reports for MAYDAY and PAN PAN flights</h2>
+<p>Every flight classified as <strong>MAYDAY</strong> or <strong>PAN PAN</strong> automatically initiates an HTKI report through the responsible agent or worker. Begin when the urgency is assigned or first detected; do not wait for landing or a separate report request. This standing instruction authorizes creating and publishing the public-safe incident report through the established HTKI Reports workflow.</p>
+<p>Search <code>magnetix-cgn/HTKI.reports</code> for the flight's existing report issue first. Reuse it, or create one after a successful search finds none, and link it to the actual source flight ID. This explicitly required report task is independent of the general Auto Task ON/OFF setting. Keep one stable report URL per flight; escalation from PAN PAN to MAYDAY and later observations revise the same report rather than creating duplicates. Preserve the incident history if urgency is later reduced or the flight is closed.</p>
+<p>Include the flight ID, urgency, incident and observation timestamps, impact, verified facts and evidence, actions taken, current state, unresolved questions and next steps. Distinguish hypotheses from facts and implemented, tested, deployed, live-verified and published outcomes. Issue an initial report with known facts and revise it as evidence changes and at mission completion; do not present an unresolved incident as resolved.</p>
+<p>Keep report source and publishable artifacts in <code>magnetix-cgn/HTKI.reports</code>. Follow its existing sequence: report issue, generate, validate, focused commit and push, established deployment, verify the exact report URL and revision, then send the verified link through the mail skill. Publish under <a href="https://htki.de/reports/">https://htki.de/reports/</a> and include it in the reports overview. Record the report issue and final URL in the source flight and its Loadsheet. Retain the overview's existing access protection.</p>
+<p>Publish only sanitized evidence suitable for the report's audience. A private source flight does not authorize disclosure of its contents, internal links, personal data, credentials or private media links. Use a public-safe summary; hold any report whose confidentiality cannot be established and state the blocker in the private handover. Incident urgency does not waive permissions for remediation or unrelated deployment.</p>
+<p>If generation, validation, deployment, publication or verification fails, record the failed step and next action in the source task and retain the report privately under <code>brain/reports/</code> when task reporting is unavailable. Report publication remains pending until verified; do not send an unverified report link or mark the flight landed before its acceptance criteria pass. This rule establishes the mandatory agent workflow; publication of the rule alone is not evidence of an installed or running background service.</p></section>
+<section id="de" lang="de">
+<h2>Deutsch</h2>
+<h3>1. Grundprinzip</h3>
+<p><strong>Ein Flight ist ein Task.</strong> Jede Mission erhält eine dauerhafte Request ID, ein Projekt/Callsign, ein GitHub-Issue bzw. eine nachvollziehbare Referenz, eine aktuelle Stage, einen verantwortlichen nächsten Akteur und nachprüfbare Abnahmekriterien. Die <a href="https://map.eventhacker.de/">Flight Map</a> zeigt den belegten Status, nicht den vermuteten Fortschritt. Ein angelegtes Issue ist noch kein Worker-ACK; ein Commit ist noch kein erfolgreiches Live-Deployment.</p>
+<div class="scroll"><table>
+<thead><tr><th>Phrase / Status</th><th>Bedeutung im Task-System</th><th>Wirkung</th></tr></thead>
+<tbody>
+<tr><td><code>Prepare Flight Plan</code> · <code>Stage 1</code></td><td>Auftrag, Ziel, Route, Risiken, Abhängigkeiten und Abnahme planen.</td><td>Entwurf; keine Ausführung.</td></tr>
+<tr><td><code>Request pushback</code></td><td>Freigabe für den nächsten definierten Schritt erbitten.</td><td>Wartet auf Entscheidung.</td></tr>
+<tr><td><code>HOLDING SHORT</code></td><td>Flug ist vorbereitet und wartet auf notwendige Freigabe oder Zuweisung.</td><td>Keine stillschweigende Startfreigabe.</td></tr>
+<tr><td><code>Pushback approved</code> · <code>Stage 2</code></td><td>Die freigegebene Planrevision darf an einen Worker übergeben werden.</td><td>Worker-Handoff erlaubt; ein tatsächlicher Dispatch und eine Worker-Quittierung müssen gesondert nachgewiesen werden.</td></tr>
+<tr><td><code>Ready for takeoff</code> / <code>Cleared for takeoff</code></td><td>Ausdrückliche Freigabe des konkret bezeichneten nächsten Schritts.</td><td>Keine pauschale Freigabe für Veröffentlichung, Versand, gefährliche Änderungen oder andere Folgeaktionen.</td></tr>
+<tr><td><code>Cleared to land</code></td><td>Ergebnis abnehmen, nachdem Abnahmekriterien und Belege geprüft wurden.</td><td>Task nur bei nachgewiesenem Abschluss schließen.</td></tr>
+<tr><td><code>HOLD</code></td><td>Blocker, fehlende Berechtigung, unbekannte Domain oder nicht prüfbare Rules.</td><td>Betroffene Aktion stoppen, Ursache nennen, Freigabe/Korrektur einholen.</td></tr>
+<tr><td><code>Change runway</code> / <code>DIVERSION</code></td><td>Andere zulässige Route, Worker oder Deployment-Methode vorschlagen.</td><td>Neuer Plan / neue Freigabe vor geänderter Ausführung.</td></tr>
+<tr><td><code>ABORT</code> / <code>CANCELLED</code></td><td>Auftrag abbrechen bzw. geplanten Flight streichen.</td><td>Ausführung stoppen; Status und Historie erhalten.</td></tr>
+<tr><td><code>NORDO</code> / <code>NO RADIO</code></td><td>Keine belegbare Worker-Abholung innerhalb von 24 Stunden <em>nach tatsächlichem Dispatch</em>.</td><td>Einmalige Warnung je Dispatch-Versuch und gesonderte Kennzeichnung; nicht PAN PAN oder MAYDAY.</td></tr>
+</tbody></table></div>
+<h3>2. Priorität und Sichtbarkeit</h3>
+<p><span class="badge">NORMAL · Blau</span> regulärer Flight. <span class="badge">PAN PAN · Orange</span> dringendes Problem mit notwendiger Aufmerksamkeit. <span class="badge">MAYDAY · Rot</span> kritischer Incident. <strong>NORDO</strong> ist unabhängig von der Prioritätsfarbe ein Kommunikations-/Worker-ACK-Problem. <strong>HOLD, HOLDING SHORT, SCHEDULED, CANCELLED und DIVERSION</strong> beschreiben Abläufe, nicht automatisch die Priorität. Weder PAN PAN noch MAYDAY erlauben das Umgehen von Freigaben oder HTKI Rules.</p>
+<h3>3. Arbeitsregeln</h3>
+<ol>
+<li><strong>Readback:</strong> Nach einer wichtigen Anweisung Request ID, Projekt/Callsign, gewünschte Aktion, aktuelle Stage, Grenzen, Verantwortlichen und nächsten Schritt eindeutig zurückmelden. Englisch für feste Kommandos, Deutsch für Erläuterungen ist zulässig.</li>
+<li><strong>Freigabe ist revisionsgebunden:</strong> Änderungen am Plan nach Freigabe machen für die geänderte Aktion eine erneute Zustimmung nötig. Dokumentation, Worker-Übernahme, Ausführung, Deployment und Publikation nicht gleichsetzen.</li>
+<li><strong>GitHub-Kommentare:</strong> Für offene Flights in <code>STAGE_2</code> oder <code>HOLDING_SHORT</code> ist eine Prüfung neuer, berechtigter Issue-Kommentare <strong>alle 15 Minuten</strong> vorgesehen. Chronologisch, inkrementell, dedupliziert, protokolliert und vor Ausführung auf Berechtigung und Freigabebedarf prüfen. Kommentar ist kein automatischer Freifahrtschein.</li>
+<li><strong>Worker-Quittierung:</strong> Nach tatsächlicher Queue-Einreihung <code>dispatched_at</code> speichern. Nur ein belastbares ACK mit Worker-Kennung zählt als abgeholt. Fehlt es spätestens <strong>24 Stunden</strong> nach Dispatch, <code>NORDO</code> melden; reine Entwürfe und nicht dispatchte HOLD-Flights starten keine Uhr.</li>
+<li><strong>Nachweis statt Annahme:</strong> Scheduled bedeutet geplant, nicht installiert; Stage 2 bedeutet beauftragt, nicht fertig; ein Issue bedeutet nicht deployed. Blocker, Zeitstempel, Worker, Runway-Wechsel und Deploy-Nachweis sichtbar halten. Geheimnisse niemals in Issues, Logs oder öffentliche Flight Maps schreiben.</li>
+</ol>
+<p class="muted">Betriebshinweis: Der 15-Minuten-Kommentar-Watchdog und die 24-Stunden-NORDO-Erkennung sind spezifizierte Anforderungen. Diese Dokumentation allein beweist nicht, dass Scheduler, Dispatcher oder Alarme bereits produktiv laufen.</p>
+<h3>4. Beispiele</h3>
+<div class="card">
+<h3>Beispiel A — sauberer Flight</h3>
+<pre>USER: Prepare Flight Plan, Echo Hotel Whiskey, Request ID EH-DEMO-01.
+AI: Stage 1. Mission: Artikelentwurf DE/EN. Keine Veröffentlichung.
+USER: Request pushback.
+AI: Holding Short. Freigabe für diese Planrevision angefordert.
+USER: Pushback approved.
+AI: Stage 2 freigegeben. Dispatch noch nicht bestätigt.
+WORKER: ACK EH-DEMO-01, worker-id dokumentiert.
+AI: Entwurf erstellt; Prüfung und Freigabe ausstehend.
+USER: Cleared to land, draft accepted.
+AI: Abnahme dokumentiert. Kein Live-Artikel ohne separate Freigabe.</pre>
+</div>
+<div class="card"><h3>Beispiel B — Domain-Blocker</h3><pre>USER: Read external-source.example and update the report.
+AI: HOLD – Domain fehlt auf der HTKI-Whitelist.
+    Keine externe Abfrage; Freigabe oder alternative zugelassene Quelle nötig.</pre></div>
+<div class="card"><h3>Beispiel C — NORDO und Kommentar</h3><pre>12:00 UTC  Flight wirklich dispatcht; Deadline = Folgetag 12:00 UTC.
+12:15 UTC  Issue-Kommentar: „Change runway: Worker B prüfen.“
+           Kommentar erfasst; Berechtigung und neue Freigabe prüfen.
+Folgetag 12:00 UTC  Noch kein Worker-ACK → NORDO / No Radio.
+           Ein Alarm je Dispatch; kein erfundener Ausführungsstatus.</pre></div>
+<div class="card"><h3>Beispiel D — Incident</h3><pre>USER: PAN PAN, Flight Map unvollständig.
+AI: Orange markieren, Problem beschreiben, Flight Plan zur Korrektur.
+USER: MAYDAY, kritischer Datenverlust bestätigt.
+AI: Rot markieren, Incident eskalieren, riskante Aktion stoppen.
+    Auch hier kein Deployment ohne erforderliche Freigabe.</pre></div>
+</section>
+<section id="en" lang="en">
+<h2>English</h2>
+<p><strong>A Flight is a task.</strong> Each mission has a stable Request ID, project/callsign, source issue, stage, responsible next actor, and verifiable acceptance criteria. The Flight Map must reflect confirmed state, never assumed progress. Aviation phrases here are internal AI workflow conventions.</p>
+<div class="scroll"><table><thead><tr><th>Call / status</th><th>Meaning</th></tr></thead><tbody>
+<tr><td>Prepare Flight Plan / Stage 1</td><td>Plan the task; do not execute.</td></tr>
+<tr><td>Request pushback / HOLDING SHORT</td><td>Ask for clearance; remain at the gate until authorized.</td></tr>
+<tr><td>Pushback approved / Stage 2</td><td>Worker handoff permitted for the approved revision; dispatch and ACK still require evidence.</td></tr>
+<tr><td>Ready for takeoff / Cleared for takeoff</td><td>Explicit clearance for a named next step, not blanket publication permission.</td></tr>
+<tr><td>Cleared to land</td><td>Accept and close only after verifying the promised result.</td></tr>
+<tr><td>HOLD</td><td>Stop the affected action because of a blocker or missing permission.</td></tr>
+<tr><td>Change runway / DIVERSION</td><td>Propose a different worker, route or deployment path; reapprove changed scope.</td></tr>
+<tr><td>ABORT / CANCELLED</td><td>Stop or cancel; retain the audit trail.</td></tr>
+<tr><td>NORDO / NO RADIO</td><td>No durable worker ACK within 24 hours of actual dispatch; alert once per dispatch attempt.</td></tr>
+</tbody></table></div>
+<p><strong>Urgency:</strong> NORMAL is blue, PAN PAN is orange and MAYDAY is red. NORDO is a separate no-contact condition, not an urgency colour. HOLD, HOLDING SHORT, scheduled, cancelled and diversion describe workflow; they do not override safety or authorization requirements.</p>
+<h3>Operational requirements</h3>
+<ol>
+<li>Read back the Request ID, callsign, exact instruction, constraints, stage, owner and next step.</li>
+<li>Bind approval to an exact plan revision. Approval to dispatch is not proof of a worker claim or permission to deploy, publish or send.</li>
+<li>Check authorized new GitHub issue comments for open Stage 2 and HOLDING SHORT flights every 15 minutes, with incremental processing, deduplication, authorization checks and audit logs.</li>
+<li>Start the 24-hour NORDO deadline only when a flight is actually dispatched to the worker queue. Require a durable worker ACK; alert once if absent by the deadline.</li>
+<li>Keep planned, dispatched, acknowledged, completed, deployed and published states distinct. Never publish secrets or imply an unverified automation is already active.</li>
+</ol>
+<p class="muted">Implementation status: The 15-minute comment checks and 24-hour NORDO alarm are specified requirements, not a claim that production scheduling or alert delivery has been verified.</p>
+<h3>Examples</h3>
+<div class="card"><pre>USER: Prepare Flight Plan, Echo Hotel Whisky, Request ID EH-DEMO-02.
+AI: Stage 1, bilingual article draft only. No publication.
+USER: Pushback approved.
+AI: Stage 2 handoff authorized; worker ACK pending.
+WORKER: ACK EH-DEMO-02.
+AI: Draft delivered for review; separate publication clearance required.</pre></div>
+<div class="card"><pre>USER: Change runway; use Worker B.
+AI: HOLDING SHORT. Revised route recorded; awaiting clearance.
+24h after actual dispatch with no ACK:
+AI: NORDO / NO RADIO, one alert, preserve dispatch history.</pre></div>
+</section>
+</main>
+<footer><a href="../">HTKI AI Rules</a> · <a href="https://map.eventhacker.de/">Eventhacker Flight Map</a> · 29 Nov 2026</footer>
+</body></html>

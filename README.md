@@ -44,11 +44,30 @@ The repository was renamed from `magnetix-cgn/htki.rules` to `magnetix-cgn/htki.
 git remote set-url origin https://github.com/magnetix-cgn/htki.qrh.git
 ```
 
-The repository rename does not move the canonical operational rules or change their authority. Continue checking https://htki.de/rules/ before operational work. Until a separately approved migration, those rules remain maintained in `magnetix-cgn/HTKI.website` under `rules/`.
+## Operational Rules
 
-## Initial work
+This is the dedicated source repository for the Rules published at https://htki.de/rules/.
+The migration is tracked as **HTKI-QRH-001** at https://github.com/magnetix-cgn/XvX/issues/412.
+The surrounding website remains in https://github.com/magnetix-cgn/HTKI.website.
+Only the published Rules are effective; open proposals are not adopted automatically.
+The existing bilingual Rules and revision history are preserved.
 
-Import and reconcile existing HTKI rules, establish versioned releases and document the flight-chat naming convention (including Flight ID and Zulu time). The existing operational rules must be checked before adopting new conventions. This README is the project introduction, not a replacement for the full rulebook.
+- Authored source: `scripts/rules/source.html`.
+- Generated public editions and supporting files: `rules/`.
+- Independent domain whitelist: `rules/domain-whitelist.json`.
+- Validation: `tests/` and the Rules consistency workflow.
+- Editing contract: [docs/rules-json.md](docs/rules-json.md).
+- Scoped release procedure: [docs/deployment.md](docs/deployment.md).
+
+Use the existing XvX environment on ChaosFrame:
+
+```sh
+/home/magnetix/projects/xvx/xvx-venv/bin/python scripts/rules/generate.py --check
+/home/magnetix/projects/xvx/xvx-venv/bin/python -m unittest discover -s tests -v
+```
+
+Each rule change needs a focused commit and the existing credential guard before push.
+Never import private website history, runtime outputs, credentials or private media links.
 
 ## License
 

@@ -1,0 +1,18 @@
+{
+  "source_url": "https://eventhacker.de/assets/AuthBackground.png",
+  "source_sha256": "0de4b74aaa30e97d3599a39c6d6aae54bd42bcf92656382239b9acbf652cabf4",
+  "ai_generated": true,
+  "note": "Existing owner-approved Authentik background. Original AI-Content label preserved.",
+  "derivatives": [
+    {
+      "filename": "rules-infrastructure-matters.webp",
+      "bytes": 51746,
+      "sha256": "fe0474fd63c5193de922714e3a1ad80596f11a67fda01b386193192dea2d58b6"
+    },
+    {
+      "filename": "rules-infrastructure-matters-share.jpg",
+      "bytes": 82985,
+      "sha256": "5dd17079228caa3fc2d23837afccb0459636a79b5a8cb7666c9fce8539bd6642"
+    }
+  ]
+}
