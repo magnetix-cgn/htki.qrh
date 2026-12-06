@@ -52,7 +52,7 @@ def main():
                            (start[0] + (end[0]-start[0])*b, start[1] + (end[1]-start[1])*b)], fill=color, width=4)
 
     text(70, 48, 'XvX / HTKI  |  Hosts and networks', 58, bold=True)
-    text(73, 132, f"IPv4 snapshot: {inventory['updated_at']}  |  Inventory v{inventory['version']}  |  Map v1.0", 27, MUTED)
+    text(73, 132, f"IPv4 snapshot: {inventory['updated_at']}  |  Inventory v{inventory['version']}  |  Map v1.1", 27, MUTED)
     wire([(75, 211), (145, 211)], BLUE)
     text(160, 190, 'Verified interface', 26, BLUE)
     wire([(545, 211), (615, 211)], AMBER, True)
@@ -91,9 +91,12 @@ def main():
         text(1687,y+106,second,23,MUTED)
 
     internal = lambda key: hosts[key]['internal_ipv4']
-    network(338,'AI VPN / tunnel',internal('ai')[0]['address'],'Peer: 10.8.0.2  |  separate observed tunnel context')
-    wire([(1405,410),(1660,410)],GREEN)
-    network(558,'Gate VPN',internal('gate')[1]['address'],'Same IP as AI; do not merge the two contexts')
+    if internal('ai'):
+        network(338,'AI VPN / tunnel',internal('ai')[0]['address'],'Separate observed tunnel context')
+        wire([(1405,410),(1660,410)],GREEN)
+    else:
+        network(338,'AI internal IPv4','None observed','Latest authenticated host check; container bridges omitted')
+    network(558,'Gate VPN',internal('gate')[1]['address'],'Verified Gate VPN interface; no AI assignment inferred')
     wire([(1405,630),(1660,630)],GREEN)
 
     box(1660,760,860,405,GREEN,fill='#f4fbf8')

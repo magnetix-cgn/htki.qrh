@@ -1,14 +1,15 @@
 {
   "schema_version": "1.0",
-  "version": 1,
-  "updated_at": "2026-12-04T03:06:25Z",
+  "version": 2,
+  "updated_at": "2026-12-06T19:42:51.445558+00:00",
   "canonical_url": "https://htki.de/rules/hosts.json",
   "scope": "Principal XvX and HTKI hosts; IPv4 snapshot, not an exhaustive network inventory.",
   "notes": [
     "null means unknown or unverified, not proof that no address exists.",
     "Internal IPv4 values include LAN and VPN addresses; network labels distinguish overlapping address spaces.",
     "External IPv4 values come from host interfaces unless verification explicitly says DNS only.",
-    "No credentials, private media links, access grants or automatic DNS/hosts-file changes are included."
+    "No credentials, private media links, access grants or automatic DNS/hosts-file changes are included.",
+    "Each host retains its own verification timestamp; the inventory update time is not a simultaneous check of every host."
   ],
   "hosts": [
     {
@@ -19,21 +20,17 @@
         "ai"
       ],
       "role": "HTKI and Eventhacker application server",
-      "internal_ipv4": [
-        {
-          "address": "10.8.0.1",
-          "network": "AI tunnel; peer 10.8.0.2"
-        }
-      ],
+      "internal_ipv4": [],
       "external_ipv4": [
         "94.130.7.235"
       ],
       "verification": {
-        "checked_at": "2026-12-04T03:06:25Z",
+        "checked_at": "2026-12-06T19:42:51.445558+00:00",
         "method": "authenticated_host_interfaces"
       },
       "notes": [
-        "Container bridge addresses are omitted."
+        "Container bridge addresses are omitted.",
+        "No non-container internal IPv4 address was present during this authenticated interface check."
       ]
     },
     {
@@ -61,9 +58,7 @@
         "checked_at": "2026-12-04T03:06:25Z",
         "method": "authenticated_host_interfaces"
       },
-      "notes": [
-        "The VPN address also occurs on AI; identify it together with its network context."
-      ]
+      "notes": []
     },
     {
       "id": "plbox2",
