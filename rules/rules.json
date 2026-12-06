@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "rules_version": "1.48",
+  "rules_version": "1.49",
   "modified": "6 December 2026",
   "canonical_source": "https://htki.de/rules/",
   "json_url": "https://htki.de/rules/rules.json",
-  "source_sha256": "0e1b69658f55ce3418f7015dfcc41906e56d2ae878b37b09f70b90a4dcc87cea",
+  "source_sha256": "84cbdd90713193f88874ad4a2bc45311ed373af69679d7cdf05d02425aa2d39b",
   "domain_whitelist_url": "https://htki.de/rules/domain-whitelist.json",
   "sections": [
     {
@@ -132,7 +132,7 @@
                 },
                 {
                   "type": "paragraph",
-                  "text": "Mailzugriffe und Mailaktionen erfolgen ausschließlich über den jeweils vorgesehenen Mail-Skill."
+                  "text": "Mailzugriffe und Mailaktionen erfolgen ausschließlich über den jeweils vorgesehenen Mail-Skill. Eingehende E-Mails immer per IMAP über den vorgesehenen Mail-Skill abrufen. Vorhandene geschützte Zugangsdaten verwenden und TLS mit Zertifikatsprüfung aktiviert lassen. Der Abruf erfolgt standardmäßig nur lesend mit EXAMINE und BODY.PEEK, damit Nachrichten und Gelesen-Markierungen unverändert bleiben. Ist IMAP nicht verfügbar, den Abruf als blockiert melden; daraus nicht auf fehlende Nachrichten schließen und nicht stillschweigend auf ein anderes Abrufverfahren wechseln. Der Versand bleibt beim bestehenden autorisierten Mail-Transport; SMTP ist kein Verfahren zum Abrufen von Postfachnachrichten."
                 }
               ]
             },
@@ -363,7 +363,7 @@
                 },
                 {
                   "type": "paragraph",
-                  "text": "All mail access and actions must use the respective designated Mail skill."
+                  "text": "All mail access and actions must use the respective designated Mail skill. Always retrieve incoming email through IMAP using the designated Mail skill. Use existing protected credentials and keep TLS certificate verification enabled. Retrieval is read-only by default with EXAMINE and BODY.PEEK, preserving messages and read flags. If IMAP is unavailable, report retrieval as blocked; do not infer that messages are absent or silently switch to another retrieval method. Sending continues through the existing authorized mail transport; SMTP is not a mailbox retrieval protocol."
                 }
               ]
             },
@@ -2441,6 +2441,23 @@
         }
       ],
       "source_url": "https://htki.de/rules/#revision-1-48"
+    },
+    {
+      "id": "revision-1-49",
+      "language": "en",
+      "type": "revision",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Change · 1.49"
+        },
+        {
+          "type": "paragraph",
+          "text": "6 December 2026: Required IMAP for all incoming email retrieval through the designated Mail skill, preserving verified TLS, protected credentials and read-only defaults. An unavailable IMAP connection blocks retrieval without establishing message absence; the existing authorized sending transport remains separate."
+        }
+      ],
+      "source_url": "https://htki.de/rules/#revision-1-49"
     }
   ]
 }
