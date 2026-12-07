@@ -1,5 +1,5 @@
 {
-  "version": 89,
+  "version": 90,
   "domains": [
     {
       "domain": "cert.europa.eu",
@@ -875,6 +875,10 @@
     },
     {
       "domain": "shehds.com",
+      "include_subdomains": false
+    },
+    {
+      "domain": "images.musicstore.de",
       "include_subdomains": false
     }
   ]
