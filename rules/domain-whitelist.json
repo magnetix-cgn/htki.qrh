@@ -1,5 +1,5 @@
 {
-  "version": 91,
+  "version": 92,
   "domains": [
     {
       "domain": "cert.europa.eu",
@@ -884,6 +884,10 @@
     {
       "domain": "idmsa.apple.com",
       "include_subdomains": false
+    },
+    {
+      "domain": "accounts.google.com",
+      "include_subdomains": true
     }
   ]
 }
