@@ -1,5 +1,5 @@
 {
-  "version": 90,
+  "version": 91,
   "domains": [
     {
       "domain": "cert.europa.eu",
@@ -447,7 +447,7 @@
     },
     {
       "domain": "icloud.com",
-      "include_subdomains": false
+      "include_subdomains": true
     },
     {
       "domain": "www.kvb.koeln",
@@ -879,6 +879,10 @@
     },
     {
       "domain": "images.musicstore.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "idmsa.apple.com",
       "include_subdomains": false
     }
   ]
