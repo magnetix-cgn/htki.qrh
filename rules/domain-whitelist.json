@@ -1,5 +1,5 @@
 {
-  "version": 92,
+  "version": 93,
   "domains": [
     {
       "domain": "cert.europa.eu",
@@ -503,6 +503,10 @@
     },
     {
       "domain": "bollwerk-club.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "bollwerk.cologne",
       "include_subdomains": false
     },
     {
