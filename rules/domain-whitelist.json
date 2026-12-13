@@ -1,5 +1,5 @@
 {
-  "version": 93,
+  "version": 94,
   "domains": [
     {
       "domain": "cert.europa.eu",
@@ -891,6 +891,10 @@
     },
     {
       "domain": "accounts.google.com",
+      "include_subdomains": true
+    },
+    {
+      "domain": "ionos.de",
       "include_subdomains": true
     }
   ]
