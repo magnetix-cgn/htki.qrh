@@ -1,10 +1,10 @@
 {
   "schema_version": "1.0",
-  "rules_version": "1.49",
-  "modified": "6 December 2026",
+  "rules_version": "1.50",
+  "modified": "13 December 2026",
   "canonical_source": "https://htki.de/rules/",
   "json_url": "https://htki.de/rules/rules.json",
-  "source_sha256": "84cbdd90713193f88874ad4a2bc45311ed373af69679d7cdf05d02425aa2d39b",
+  "source_sha256": "f16b377b3a92a95de7a2dfe60f602fb41fbadce664d6d2560adb5b2dc4be3878",
   "domain_whitelist_url": "https://htki.de/rules/domain-whitelist.json",
   "sections": [
     {
@@ -2458,6 +2458,61 @@
         }
       ],
       "source_url": "https://htki.de/rules/#revision-1-49"
+    },
+    {
+      "id": "browser-selection",
+      "language": "en",
+      "type": "section",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Browser selection: Chromium, Chrome Debug and application priorities"
+        },
+        {
+          "type": "paragraph",
+          "text": "For browser interaction, use the existing visible Chromium sessions through the established chrome-debug (Chrome Debug / CDP) workflow and the relevant application-specific skill. Do not use the ChatGPT in-app browser or embedded browser for these tasks, including as an automatic fallback.",
+          "inline_code": [
+            "chrome-debug"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prefer Chrome Magic / CM / Charlie Mike for WhatsApp. If it is unavailable or cannot execute the task, automatically continue on ChaosFrame through the existing authorized workflow. WhatsApp access and sending continue through whatsapp-via-web.",
+          "inline_code": [
+            "whatsapp-via-web"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Prefer ChaosFrame for Instagram and Facebook. If it is unavailable or cannot execute the task, use Chrome Magic when its existing authorized Chromium session supports the task. For other browser tasks, prefer Chrome Magic and use the established ChaosFrame fallback when needed. Check actual availability, connection and the intended signed-in account before selecting either host; preserve existing authorization and record any fallback reason. If neither authorized session is usable, hold the affected browser step and report the concrete prerequisite."
+        },
+        {
+          "type": "paragraph",
+          "text": "Resolve hosts and connections through network-view. Existing domain checks, protected credential handling, application permissions, interactive sign-in requirements and independent sending, publication and release gates remain in force. Do not copy browser profiles, cookies or session secrets between hosts.",
+          "inline_code": [
+            "network-view"
+          ]
+        }
+      ],
+      "source_url": "https://htki.de/rules/#browser-selection"
+    },
+    {
+      "id": "revision-1-50",
+      "language": "en",
+      "type": "revision",
+      "content": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Change · 1.50"
+        },
+        {
+          "type": "paragraph",
+          "text": "13 December 2026: Required visible Chromium through Chrome Debug instead of the in-app browser, with Chrome Magic preferred for WhatsApp, ChaosFrame preferred for Instagram and Facebook, and availability-based fallback between existing authorized sessions."
+        }
+      ],
+      "source_url": "https://htki.de/rules/#revision-1-50"
     }
   ]
 }
