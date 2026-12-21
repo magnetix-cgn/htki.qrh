@@ -1,5 +1,5 @@
 {
-  "version": 94,
+  "version": 95,
   "domains": [
     {
       "domain": "cert.europa.eu",
@@ -896,6 +896,38 @@
     {
       "domain": "ionos.de",
       "include_subdomains": true
+    },
+    {
+      "domain": "events.ccc.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "fahrplan.events.ccc.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "api.events.ccc.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "eventphone.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "guru3.eventphone.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "40c3.c3nav.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.hvv.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "www.bahn.de",
+      "include_subdomains": false
     }
   ]
 }
