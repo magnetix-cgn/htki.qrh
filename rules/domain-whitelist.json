@@ -1,5 +1,5 @@
 {
-  "version": 95,
+  "version": 96,
   "domains": [
     {
       "domain": "cert.europa.eu",
@@ -927,6 +927,10 @@
     },
     {
       "domain": "www.bahn.de",
+      "include_subdomains": false
+    },
+    {
+      "domain": "thiemo.email",
       "include_subdomains": false
     }
   ]
